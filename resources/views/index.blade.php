@@ -155,10 +155,10 @@
             <div class="search-bar row bg-light p-2 my-2 rounded-4">
               <div class="col-md-4 d-none d-md-block">
                 <select class="form-select border-0 bg-transparent">
-                  <option>All Categories</option>
-                  <option>Groceries</option>
-                  <option>Drinks</option>
-                  <option>Chocolates</option>
+                  <option>Semua Kategori</option>
+                  <option>Grosir</option>
+                  <option>Minuman</option>
+                  <option>Cokelat</option>
                 </select>
               </div>
               <div class="col-11 col-md-7">
@@ -174,18 +174,18 @@
           
           <div class="col-sm-8 col-lg-4 d-flex justify-content-end gap-5 align-items-center mt-4 mt-sm-0 justify-content-center justify-content-sm-end">
             <div class="support-box text-end d-none d-xl-block">
-              <span class="fs-6 text-muted">For Support?</span>
-              <h5 class="mb-0">+980-34984089</h5>
+              <span class="fs-6 text-muted">Ada Kendala?</span>
+              <h5 class="mb-0 medium">+62-8625111234</h5>
             </div>
 
             <ul class="d-flex justify-content-end list-unstyled m-0">
               <li>
-                <a href="#" class="rounded-circle bg-light p-2 mx-1">
+                <a href="#" class="rounded-circle bg-light edium mx-1">
                   <svg width="24" height="24" viewBox="0 0 24 24"><use xlink:href="#user"></use></svg>
                 </a>
               </li>
               <li>
-                <a href="#" class="rounded-circle bg-light p-2 mx-1">
+                <a href="{{ route('coba') }}" class="rounded-circle bg-light p-2 mx-1">
                   <svg width="24" height="24" viewBox="0 0 24 24"><use xlink:href="#heart"></use></svg>
                 </a>
               </li>
@@ -203,7 +203,7 @@
 
             <div class="cart text-end d-none d-lg-block dropdown">
               <button class="border-0 bg-transparent d-flex flex-column gap-2 lh-1" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCart" aria-controls="offcanvasCart">
-                <span class="fs-6 text-muted dropdown-toggle">Your Cart</span>
+                <span class="fs-6 text-muted dropdown-toggle">Keranjang Saya</span>
                 <span class="cart-total fs-5 fw-bold">$1290.00</span>
               </button>
             </div>
@@ -449,7 +449,7 @@
 
             <div class="section-header d-flex flex-wrap flex-wrap justify-content-between mb-5">
               
-              <h2 class="section-title">Newly Arrived Brands</h2>
+              <h2 class="section-title">Barang Baru</h2>
 
               <div class="d-flex align-items-center">
                 <a href="#" class="btn-link text-decoration-none">View All Categories →</a>
@@ -1327,7 +1327,7 @@
 
             <div class="section-header d-flex flex-wrap justify-content-between my-5">
               
-              <h2 class="section-title">Best selling products</h2>
+              <h2 class="section-title">Produk Terlaris</h2>
 
               <div class="d-flex align-items-center">
                 <a href="#" class="btn-link text-decoration-none">View All Categories →</a>
@@ -1890,10 +1890,10 @@
 
             <div class="section-header d-flex justify-content-between">
               
-              <h2 class="section-title">Just arrived</h2>
+              <h2 class="section-title">Produk Baru</h2>
 
               <div class="d-flex align-items-center">
-                <a href="#" class="btn-link text-decoration-none">View All Categories →</a>
+                <a href="#" class="btn-link text-decoration-none">Lihat Semua Kategori →</a>
                 <div class="swiper-buttons">
                   <button class="swiper-prev products-carousel-prev btn btn-primary">❮</button>
                   <button class="swiper-next products-carousel-next btn btn-primary">❯</button>
@@ -2145,9 +2145,9 @@
       <div class="container-fluid">
         <div class="row">
           <div class="section-header d-flex align-items-center justify-content-between my-5">
-            <h2 class="section-title">Our Recent Blog</h2>
+            <h2 class="section-title">Artikel Terbaru</h2>
             <div class="btn-wrap align-right">
-              <a href="#" class="d-flex align-items-center nav-link">Read All Articles <svg width="24" height="24"><use xlink:href="#arrow-right"></use></svg></a>
+              <a href="#" class="d-flex align-items-center nav-link">Lihat Semua Artikel <svg width="24" height="24"><use xlink:href="#arrow-right"></use></svg></a>
             </div>
           </div>
         </div>
