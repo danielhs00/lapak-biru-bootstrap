@@ -18,10 +18,19 @@ class User extends Authenticatable
      * @var list<string>
      */
     protected $fillable = [
+        'vendor_id',
         'name',
         'email',
+        'username',
         'password',
+        'role',
+        'is_active',
     ];
+
+    public function vendor()
+    {
+        return $this->belongsTo(Vendor::class);
+    }
 
     /**
      * The attributes that should be hidden for serialization.
